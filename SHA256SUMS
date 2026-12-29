@@ -1,0 +1,7 @@
+1893ecc30fcf51ce7d5f24f7ad3aa11f87eeef9f8d28aad64b43526e95e4bbea  .claude/skills/multiset-count-delta-evidence-audit/SKILL.md
+e2ee86b1354b3ba91a147b8e43e609124ce19f38762f130636061a9d94ed0753  .claude/skills/multiset-count-delta-evidence-audit/examples/reconciliation-report.json
+9191299042a5aa9b138ed4e6e2de1b09898d2752e5137131f4ae7348d72ff9fb  .claude/skills/multiset-count-delta-evidence-audit/examples/reconciliation.json
+bec900324fd2d966ae7abede6f9215e80537c77fb9cfbb61ebfb8e1d4d45f4ee  .claude/skills/multiset-count-delta-evidence-audit/references/schema.md
+e71bc5aaf1d84639d190af179dcbff01c3243eb8bf02f5183bf974b24f70a78b  .claude/skills/multiset-count-delta-evidence-audit/scripts/audit.py
+59483296879d306e6bb2484daba86833916995a27c334ffd7847f8a5ac373c15  .claude/skills/multiset-count-delta-evidence-audit/tests/test_audit.py
+ac7fbd3cc3ee01db650bfee9fd84a81d25da6e7c6ffe9237e2c0c25acbbf7607  README.md

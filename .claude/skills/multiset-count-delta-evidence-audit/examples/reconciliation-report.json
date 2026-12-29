@@ -1,0 +1,65 @@
+{
+  "status": "FAIL",
+  "rows": [
+    {
+      "token": "stage1",
+      "expected": {
+        "before": 2,
+        "after": 1,
+        "delta": -1
+      },
+      "observed": {
+        "before": 2,
+        "after": 1,
+        "delta": -1
+      },
+      "status": "PASS"
+    },
+    {
+      "token": "stage2",
+      "expected": {
+        "before": 1,
+        "after": 2,
+        "delta": 1
+      },
+      "observed": {
+        "before": 1,
+        "after": 2,
+        "delta": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "token": " A",
+      "expected": {
+        "before": 1,
+        "after": 0,
+        "delta": -1
+      },
+      "observed": {
+        "before": 1,
+        "after": 0
+      },
+      "status": "REVIEW"
+    },
+    {
+      "token": "A",
+      "expected": {
+        "before": 0,
+        "after": 1,
+        "delta": 1
+      },
+      "observed": {
+        "before": 0,
+        "after": 1,
+        "delta": 0
+      },
+      "status": "FAIL"
+    }
+  ],
+  "summary": {
+    "PASS": 2,
+    "FAIL": 1,
+    "REVIEW": 1
+  }
+}
